@@ -1,0 +1,17 @@
+
+# Dépendances Composer
+/vendor/
+
+# Photos et fichiers des candidatures
+/uploads/*
+!/uploads/.gitkeep
+
+# Fichiers de configuration sensibles
+.env
+.env.*
+!.env.example
+
+# Fichiers temporaires
+*.log
+.DS_Store
+Thumbs.db
